@@ -1,0 +1,128 @@
+{
+ "records": 5696,
+ "with_topic": 5696,
+ "health": 0,
+ "sample": 200,
+ "legal_text_title": 200,
+ "legal_with_topic": 200,
+ "legal_with_linked_works": 0,
+ "legal_has_description": 0,
+ "distinct_titles": 16,
+ "titles": [
+  {
+   "title": "Orden de 30 de diciembre de 2022 por la que se aprueba la convocatoria 2022 de ayudas a «Proyectos de Generación de Conocimiento» y a actuaciones para la formación de per",
+   "n": 110,
+   "topics": [
+    [
+     "Research, Science, and Academia",
+     110
+    ]
+   ]
+  },
+  {
+   "title": "Resolución de 21 de diciembre de 2022 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria del año 2022 de ayudas para contrato",
+   "n": 34,
+   "topics": [
+    [
+     "Research, Science, and Academia",
+     34
+    ]
+   ]
+  },
+  {
+   "title": "Resolución de 21 de diciembre de 2022 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2022 de las ayudas Ramón y Cajal.",
+   "n": 12,
+   "topics": [
+    [
+     "Research, Science, and Academia",
+     12
+    ]
+   ]
+  },
+  {
+   "title": "Resolución de 19 de diciembre de 2022 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2022 de las ayudas Juan de la Cierva",
+   "n": 12,
+   "topics": [
+    [
+     "Research, Science, and Academia",
+     12
+    ]
+   ]
+  },
+  {
+   "title": "Orden de 28 de diciembre de 2022 por la que se aprueba la convocatoria del año 2022 de ayudas a proyectos de colaboración público-privada (ayudas para actividades no econ",
+   "n": 5,
+   "topics": [
+    [
+     "Research, Science, and Academia",
+     5
+    ]
+   ]
+  },
+  {
+   "title": "Resolución de 19 de diciembre de 2022 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria 2022 de ayudas para personal técnico",
+   "n": 4,
+   "topics": [
+    [
+     "Research, Science, and Academia",
+     4
+    ]
+   ]
+  },
+  {
+   "title": "Resolución de 7 de octubre de 2022 de la Presidencia de la Agencia Estatal de Investigación, por la que se aprueba la convocatoria del año 2022 de las ayudas para incenti",
+   "n": 4,
+   "topics": [
+    [
+     "Research, Science, and Academia",
+     4
+    ]
+   ]
+  },
+  {
+   "title": "Orden de 28 de diciembre de 2022 por la que se aprueba la convocatoria del año 2022 de ayudas a proyectos de colaboración público-privada (ayudas sujetas a RGEC)",
+   "n": 4,
+   "topics": [
+    [
+     "Public-Private Partnership Projects",
+     4
+    ]
+   ]
+  }
+ ],
+ "domains": [
+  [
+   "Social Sciences",
+   200
+  ]
+ ],
+ "same_agency_real_titles": {
+  "records": 3179,
+  "health": 407
+ },
+ "spain_all": 12666,
+ "by_topic": [
+  [
+   "Research, Science, and Academia",
+   5426
+  ],
+  [
+   "Public-Private Partnership Projects",
+   269
+  ],
+  [
+   "Innovation Policy and R&D",
+   1
+  ]
+ ],
+ "example_descriptions": [
+  "",
+  "",
+  ""
+ ],
+ "example_ids": [
+  "https://openalex.org/G2948584990",
+  "https://openalex.org/G943644393",
+  "https://openalex.org/G4679089445"
+ ]
+}

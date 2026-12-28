@@ -1,0 +1,67 @@
+{
+ "ES": {
+  "awards": 12666,
+  "no_topic": 631,
+  "pct": 5.0
+ },
+ "PT": {
+  "awards": 3597,
+  "no_topic": 96,
+  "pct": 2.7
+ },
+ "CL": {
+  "awards": 2108,
+  "no_topic": 15,
+  "pct": 0.7
+ },
+ "MX": {
+  "awards": 11871,
+  "no_topic": 11871,
+  "pct": 100.0
+ },
+ "BR": {
+  "awards": 14019,
+  "no_topic": 11111,
+  "pct": 79.3
+ },
+ "title_language": {
+  "spanish/portuguese": {
+   "n": 264,
+   "no_topic": 3
+  },
+  "english": {
+   "n": 220,
+   "no_topic": 0
+  },
+  "unclear": {
+   "n": 17,
+   "no_topic": 6
+  },
+  "no title": {
+   "n": 1,
+   "no_topic": 1
+  }
+ },
+ "skipped_legal_titles": 98,
+ "examples": [
+  "DESARROLLO DE VECTORES ADENOASOCIADOS PARA LA TERAPIA GENICA RENAL IN VIVO: TRATAMIENTO DE LA POLIQUISTOSIS RENAL AUTOSOMICA DOMINANTE TIPO II",
+  "DESIGUALDAD, MOVILIDAD Y CONFLICTO SOCIAL EN LA CATALUÑA VIEJA (S. XIII-XVI)",
+  "RED ESPAÑOLA DE ESTIMULACION CEREBRAL",
+  "Investigación de terapias antiandrogénicas como estrategias exitosas para el cáncer de mama triple negativo.",
+  "EL ESPAÑOL EN EL ESTRECHO DE GIBRALTAR Y EL MAGREB",
+  "Análisis de la conectividad funcional del cerebro, su morfometría y desarrollo psicomotor de prematuros en edad escolar: Relación con el aporte nutricional temprano recibido",
+  "ANALITICA DE TRANSPORTE SOSTENIBLE EN LA DISTRIBUCION EN ULTIMA MILLA EN CIUDADES INTELIGENTES CONSIDERANDO EL CONSUMO ENERGETICO EN VEHICULOS DE BAJO IMPACTO MEDIOAMBIENTAL",
+  "OPERACION, MODELOS DE NEGOCIO PARA HUBS DE RECARGA DE VEHICULOS ELECTRICOS"
+ ],
+ "mexico_200": {
+  "title_is_level_and_name": 200,
+  "description_is_english_sentence": 200
+ },
+ "capes_titles": [
+  "CAPES-PRINT Capacitação for Mario Junior Nadaline Barbosa (2023)",
+  "CAPES-PRINT Professor Visitante for Delfim Sardo (2023)",
+  "CAPES-PRINT Doutorado Sanduíche for Ana Clara Barbosa Antonelli (2023)",
+  "CAPES-PRINT Doutorado Sanduíche for Isadora Pelegrini Silva (2023)",
+  "CAPES-PRINT Doutorado Sanduíche for Andria Paula Lima (2023)"
+ ]
+}

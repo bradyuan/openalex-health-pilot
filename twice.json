@@ -1,0 +1,15 @@
+{
+ "bdns": 5696,
+ "finder": 3179,
+ "bdns_amt": 5696,
+ "finder_amt": 3179,
+ "bdns_inst": 5320,
+ "finder_inst": 2547,
+ "matched_one_to_one": 9,
+ "finder_usable": 2547,
+ "bdns_usable": 5320,
+ "matched_with_institutions_shuffled": 98,
+ "finder_health": 407,
+ "usd_bdns": 865033683.3999895,
+ "usd_finder": 575868772.8799993
+}

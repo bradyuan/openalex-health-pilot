@@ -1,0 +1,187 @@
+{
+ "all_awards_2023": 332910,
+ "health": 55265,
+ "no_topic": 43024,
+ "health_amount_missing": 6676,
+ "health_country_known": 4324,
+ "health_inst_country_missing": 12471,
+ "subaward_records": 5471,
+ "not_research": 2719,
+ "income": {
+  "High income": {
+   "countries": 85,
+   "awards_to_institutions_there": 39868,
+   "awards_recipient_country": 3760
+  },
+  "Low income": {
+   "countries": 25,
+   "awards_to_institutions_there": 91,
+   "awards_recipient_country": 194
+  },
+  "Lower middle income": {
+   "countries": 47,
+   "awards_to_institutions_there": 380,
+   "awards_recipient_country": 293
+  },
+  "Upper middle income": {
+   "countries": 58,
+   "awards_to_institutions_there": 1907,
+   "awards_recipient_country": 178
+  }
+ },
+ "sub_top200": {
+  "n": 200,
+  "comparable": 200,
+  "larger_than_parent": 4,
+  "parents_starting_2023": 75,
+  "worst": [
+   [
+    "https://openalex.org/G9001240223",
+    "usaspending_subaward/ASST_NON_R01AG071520_075/HD1WMN6945W6",
+    981989198.0,
+    "https://openalex.org/G9000881037",
+    3201494.0
+   ],
+   [
+    "https://openalex.org/G9001255682",
+    "usaspending_subaward/ASST_NON_RF1AG077103_075/EAL3QNJK3CB9",
+    3137571.0,
+    "https://openalex.org/G4779695147",
+    2466001.0
+   ],
+   [
+    "https://openalex.org/G9001236962",
+    "usaspending_subaward/ASST_NON_R01CA275007_075/JZD1HLM2ZU83",
+    2993662.07,
+    "https://openalex.org/G9000870271",
+    2620157.0
+   ],
+   [
+    "https://openalex.org/G9001217826",
+    "usaspending_subaward/ASST_NON_R01NS133998_075/NN5NML6VUCF9",
+    2404194.0,
+    "https://openalex.org/G9000879510",
+    1419875.0
+   ]
+  ]
+ },
+ "sub_random200": {
+  "n": 200,
+  "comparable": 197,
+  "larger_than_parent": 2,
+  "parents_starting_2023": 64,
+  "worst": [
+   [
+    "https://openalex.org/G9001199053",
+    "usaspending_subaward/ASST_NON_R21AI156573_075/WK63UJ11C2H7",
+    548202.0,
+    "https://openalex.org/G1104600388",
+    454391.0
+   ],
+   [
+    "https://openalex.org/G9001253930",
+    "usaspending_subaward/ASST_NON_R21CA267152_075/NA7AKMLK2BM1",
+    490735.0,
+    "https://openalex.org/G3422879368",
+    431063.0
+   ]
+  ]
+ },
+ "nih": {
+  "sampled": 200,
+  "grant_numbers": 153,
+  "matched": 153,
+  "labels": {
+   "one year on record": 26,
+   "equals all-year total": 126,
+   "neither": 1
+  },
+  "openalex_sum": 222806335.0,
+  "reporter_total": 222800190.0,
+  "examples": [
+   [
+    "R43HL154880",
+    245728.0,
+    245728.0,
+    245728.0,
+    {
+     "2023": 245728.0
+    },
+    "https://openalex.org/G895124552"
+   ],
+   [
+    "R43NS134458",
+    499999.0,
+    499999.0,
+    499999.0,
+    {
+     "2023": 499999.0
+    },
+    "https://openalex.org/G3683215438"
+   ],
+   [
+    "R01HL167524",
+    2769937.0,
+    2769937.0,
+    716788.0,
+    {
+     "2026": 669508.0,
+     "2025": 703074.0,
+     "2024": 680567.0,
+     "2023": 716788.0
+    },
+    "https://openalex.org/G9000872573"
+   ],
+   [
+    "S21MD018960",
+    8000000.0,
+    8000000.0,
+    2000000.0,
+    {
+     "2026": 2000000.0,
+     "2025": 2000000.0,
+     "2024": 2000000.0,
+     "2023": 2000000.0
+    },
+    "https://openalex.org/G9000908696"
+   ],
+   [
+    "R03DK135786",
+    236514.0,
+    236514.0,
+    120594.0,
+    {
+     "2024": 115920.0,
+     "2023": 120594.0
+    },
+    "https://openalex.org/G62211952"
+   ],
+   [
+    "R01CA283038",
+    2828006.0,
+    2828006.0,
+    790615.0,
+    {
+     "2026": 790615.0,
+     "2025": 690851.0,
+     "2024": 655424.0,
+     "2023": 691116.0
+    },
+    "https://openalex.org/G9000866202"
+   ]
+  ],
+  "neither": [
+   [
+    "F31CA268923",
+    68572.0,
+    62427.0,
+    33646.0,
+    {
+     "2024": 28781.0,
+     "2023": 33646.0
+    },
+    "https://openalex.org/G2875060418"
+   ]
+  ]
+ }
+}

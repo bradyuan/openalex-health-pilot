@@ -1,0 +1,73 @@
+{
+ "mx_fields_in_sample": [
+  [
+   "Medicina y Ciencias de la Salud",
+   31
+  ],
+  [
+   "Ciencias Sociales",
+   30
+  ],
+  [
+   "Físico-Matemáticas y Ciencias de la Tierra",
+   28
+  ],
+  [
+   "Biología y Química",
+   24
+  ],
+  [
+   "Humanidades",
+   23
+  ],
+  [
+   "Ciencias de Agricultura, Agropecuarias, Forestales y de Ecosistemas",
+   20
+  ],
+  [
+   "Ciencias de la Conducta y la Educación",
+   19
+  ],
+  [
+   "Ingenierías y Desarrollo Tecnológico",
+   14
+  ],
+  [
+   "Interdisciplinaria",
+   10
+  ],
+  [
+   "Biotecnología y Ciencias Agropecuarias",
+   1
+  ]
+ ],
+ "mx_total": 11871,
+ "mx_medicina_salud": 1391,
+ "check": {
+  "n": 200,
+  "inferred": 199,
+  "domain_right": 168,
+  "health_right": 185,
+  "known_health": 44,
+  "inferred_health": 44,
+  "both_health": 37
+ },
+ "cpsf": {
+  "n": 200,
+  "classified": 143,
+  "health": 19,
+  "total": 8064
+ },
+ "crossref_work_funders": {
+  "n": 200,
+  "classified": 200,
+  "health": 29,
+  "total": 5018
+ },
+ "capes_dri": {
+  "n": 200,
+  "classified": 13,
+  "health": 2,
+  "total": 5372
+ }
+}

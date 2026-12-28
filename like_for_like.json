@@ -1,0 +1,18 @@
+{
+ "High income": {
+  "fellowships": 29529,
+  "fellowships_no_topic_pct": 3.9,
+  "everything_else": 199316,
+  "everything_else_no_topic_pct": 5.3,
+  "all": 228845,
+  "no_topic": 11816
+ },
+ "Upper middle income": {
+  "fellowships": 25925,
+  "fellowships_no_topic_pct": 97.6,
+  "everything_else": 20869,
+  "everything_else_no_topic_pct": 27.7,
+  "all": 46794,
+  "no_topic": 31085
+ }
+}

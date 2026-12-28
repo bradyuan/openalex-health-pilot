@@ -1,0 +1,184 @@
+{
+ "conahcyt_snii_ckan": {
+  "n": 200,
+  "funder": [
+   [
+    "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+    200
+   ]
+  ],
+  "type": [
+   [
+    "fellowship",
+    200
+   ]
+  ],
+  "scheme": [
+   [
+    "SNII Investigador Nivel 1",
+    107
+   ],
+   [
+    "SNII Candidato a Investigador",
+    58
+   ],
+   [
+    "SNII Investigador Nivel 2",
+    28
+   ]
+  ],
+  "has_title": 200,
+  "distinct_titles": 200,
+  "has_description": 200,
+  "has_outputs": 0,
+  "lead_named": 200,
+  "lead_linked_to_author": 121,
+  "has_amount": 186
+ },
+ "cpsf": {
+  "n": 200,
+  "funder": [
+   [
+    "China Postdoctoral Science Foundation",
+    200
+   ]
+  ],
+  "type": [
+   [
+    "fellowship",
+    200
+   ]
+  ],
+  "scheme": [
+   [
+    "General grant, batch 73",
+    103
+   ],
+   [
+    "General grant, batch 74",
+    90
+   ],
+   [
+    "General grant: regional plan, batch 74",
+    5
+   ]
+  ],
+  "has_title": 0,
+  "distinct_titles": 1,
+  "has_description": 0,
+  "has_outputs": 143,
+  "lead_named": 200,
+  "lead_linked_to_author": 0,
+  "has_amount": 200
+ },
+ "capes_dri": {
+  "n": 200,
+  "funder": [
+   [
+    "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+    200
+   ]
+  ],
+  "type": [
+   [
+    "fellowship",
+    200
+   ]
+  ],
+  "scheme": [
+   [
+    "CAPES-PRINT",
+    162
+   ],
+   [
+    "PDSE",
+    15
+   ],
+   [
+    "BRAFITEC",
+    8
+   ]
+  ],
+  "has_title": 200,
+  "distinct_titles": 200,
+  "has_description": 0,
+  "has_outputs": 13,
+  "lead_named": 200,
+  "lead_linked_to_author": 122,
+  "has_amount": 198
+ },
+ "crossref_work_funders": {
+  "n": 200,
+  "funder": [
+   [
+    "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    200
+   ]
+  ],
+  "type": [
+   [
+    "None",
+    200
+   ]
+  ],
+  "scheme": [
+   [
+    "None",
+    200
+   ]
+  ],
+  "has_title": 0,
+  "distinct_titles": 1,
+  "has_description": 0,
+  "has_outputs": 200,
+  "lead_named": 0,
+  "lead_linked_to_author": 0,
+  "has_amount": 0
+ },
+ "types_MX": [
+  [
+   "conahcyt_snii_ckan",
+   11871
+  ]
+ ],
+ "types_BR": [
+  [
+   "capes_dri",
+   5372
+  ],
+  [
+   "crossref_work_funders",
+   5018
+  ],
+  [
+   "fapesp_bv",
+   244
+  ],
+  [
+   "capes_cooperacao_internacional",
+   215
+  ],
+  [
+   "europepmc_work_funders",
+   148
+  ]
+ ],
+ "types_CN": [
+  [
+   "cpsf",
+   8064
+  ],
+  [
+   "nssfc",
+   31
+  ],
+  [
+   "guangdong_nsf",
+   6
+  ],
+  [
+   "beijing_nsf",
+   1
+  ]
+ ]
+}

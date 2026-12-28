@@ -1,0 +1,215 @@
+{
+ "High income": {
+  "awards": 228845,
+  "no_topic": 11816,
+  "no_topic_pct": 5.2,
+  "health": 49315,
+  "health_no_amount": 5587,
+  "health_no_amount_pct": 11.3
+ },
+ "Low income": {
+  "awards": 0,
+  "no_topic": 0,
+  "no_topic_pct": null,
+  "health": 0,
+  "health_no_amount": 0,
+  "health_no_amount_pct": null
+ },
+ "Lower middle income": {
+  "awards": 236,
+  "no_topic": 2,
+  "no_topic_pct": 0.8,
+  "health": 141,
+  "health_no_amount": 114,
+  "health_no_amount_pct": 80.9
+ },
+ "Upper middle income": {
+  "awards": 46794,
+  "no_topic": 31085,
+  "no_topic_pct": 66.4,
+  "health": 2046,
+  "health_no_amount": 974,
+  "health_no_amount_pct": 47.6
+ },
+ "US": {
+  "awards": 72825,
+  "no_topic": 5449,
+  "no_topic_pct": 7.5,
+  "health": 23207,
+  "health_no_amount": 1783,
+  "health_no_amount_pct": 7.7
+ },
+ "GB": {
+  "awards": 20063,
+  "no_topic": 2376,
+  "no_topic_pct": 11.8,
+  "health": 3000,
+  "health_no_amount": 183,
+  "health_no_amount_pct": 6.1
+ },
+ "JP": {
+  "awards": 32492,
+  "no_topic": 7,
+  "no_topic_pct": 0.0,
+  "health": 8077,
+  "health_no_amount": 319,
+  "health_no_amount_pct": 3.9
+ },
+ "CA": {
+  "awards": 26579,
+  "no_topic": 790,
+  "no_topic_pct": 3.0,
+  "health": 4779,
+  "health_no_amount": 126,
+  "health_no_amount_pct": 2.6
+ },
+ "DE": {
+  "awards": 17290,
+  "no_topic": 752,
+  "no_topic_pct": 4.3,
+  "health": 1538,
+  "health_no_amount": 693,
+  "health_no_amount_pct": 45.1
+ },
+ "CN": {
+  "awards": 18945,
+  "no_topic": 8102,
+  "no_topic_pct": 42.8,
+  "health": 1356,
+  "health_no_amount": 383,
+  "health_no_amount_pct": 28.2
+ },
+ "BR": {
+  "awards": 14019,
+  "no_topic": 11111,
+  "no_topic_pct": 79.3,
+  "health": 562,
+  "health_no_amount": 463,
+  "health_no_amount_pct": 82.4
+ },
+ "MX": {
+  "awards": 11871,
+  "no_topic": 11871,
+  "no_topic_pct": 100.0,
+  "health": 0,
+  "health_no_amount": 0,
+  "health_no_amount_pct": null
+ },
+ "IN": {
+  "awards": 208,
+  "no_topic": 0,
+  "no_topic_pct": 0.0,
+  "health": 139,
+  "health_no_amount": 114,
+  "health_no_amount_pct": 82.0
+ },
+ "ZA": {
+  "awards": 0,
+  "no_topic": 0,
+  "no_topic_pct": null,
+  "health": 0,
+  "health_no_amount": 0,
+  "health_no_amount_pct": null
+ },
+ "CL": {
+  "awards": 2108,
+  "no_topic": 15,
+  "no_topic_pct": 0.7,
+  "health": 203,
+  "health_no_amount": 0,
+  "health_no_amount_pct": 0.0
+ },
+ "AR": {
+  "awards": 0,
+  "no_topic": 0,
+  "no_topic_pct": null,
+  "health": 0,
+  "health_no_amount": 0,
+  "health_no_amount_pct": null
+ },
+ "low_income_recipients": {
+  "by_institution": 91,
+  "by_recipient_country": 194,
+  "both": 26
+ },
+ "who_funds_low_income": [
+  [
+   "United States Agency for International Development",
+   101
+  ],
+  [
+   "Bill and Melinda Gates Foundation",
+   39
+  ],
+  [
+   "European Commission",
+   26
+  ],
+  [
+   "Centers for Disease Control and Prevention",
+   18
+  ],
+  [
+   "International Development Research Centre",
+   7
+  ],
+  [
+   "Wellcome Trust",
+   1
+  ],
+  [
+   "Foreign, Commonwealth and Development Office",
+   1
+  ],
+  [
+   "European and Developing Countries Clinical Trials Partnership",
+   1
+  ]
+ ],
+ "health_by_year": {
+  "2015": {
+   "n": 43704,
+   "no_amount": 5908
+  },
+  "2016": {
+   "n": 45566,
+   "no_amount": 5752
+  },
+  "2017": {
+   "n": 46212,
+   "no_amount": 5965
+  },
+  "2018": {
+   "n": 49154,
+   "no_amount": 6594
+  },
+  "2019": {
+   "n": 51437,
+   "no_amount": 7015
+  },
+  "2020": {
+   "n": 57433,
+   "no_amount": 8028
+  },
+  "2021": {
+   "n": 51771,
+   "no_amount": 7483
+  },
+  "2022": {
+   "n": 54756,
+   "no_amount": 7982
+  },
+  "2023": {
+   "n": 55265,
+   "no_amount": 6676
+  },
+  "2024": {
+   "n": 52092,
+   "no_amount": 5855
+  },
+  "2025": {
+   "n": 44384,
+   "no_amount": 6381
+  }
+ }
+}
